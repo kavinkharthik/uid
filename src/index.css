@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  transition: background-color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Dark mode styles */
+[data-theme="dark"] body {
+  background-color: #1a1a2e;
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .header {
+  background: rgba(26, 26, 46, 0.95);
+  border-bottom: 1px solid rgba(74, 85, 104, 0.3);
+}
+
+[data-theme="dark"] .metric-card {
+  background: rgba(45, 55, 72, 0.95);
+  border: 1px solid rgba(74, 85, 104, 0.3);
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .metric-title {
+  color: #a0aec0;
+}
+
+[data-theme="dark"] .metric-value {
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .progress-text {
+  color: #a0aec0;
+}
+
+[data-theme="dark"] .page-container {
+  background: rgba(45, 55, 72, 0.95);
+  color: #e2e8f0;
+}
